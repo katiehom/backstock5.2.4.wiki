@@ -15,6 +15,6 @@ These are Katie's original notes for brainstorming, organization, and developmen
 
 ## Backstock Item Model 
 
-<img width="178" alt="backstockItemModel" src="https://user-images.githubusercontent.com/52755177/228020105-9e4d34f7-e486-4ac9-b447-accd1fa3f0b8.png">
+<img width="178" alt="backstockItemModel" src="https://user-images.githubusercontent.com/52755177/228020105-9e4d34f7-e486-4ac9-b447-accd1fa3f0b8.png" alt="Screenshot of squares showing examples of items and their details" />
 
 
