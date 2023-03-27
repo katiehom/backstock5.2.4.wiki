@@ -1,13 +1,20 @@
 # Backstock Wiki
 
 ---
+![backstockNotes1](https://user-images.githubusercontent.com/52755177/228021753-cdced0e6-cfc7-4f30-bfd3-ed96c35a79f3.jpg)
+![backstockNotes2](https://user-images.githubusercontent.com/52755177/228021765-89b023f9-3446-4927-b091-c5654158aacb.jpg)
+![backstockNotes3](https://user-images.githubusercontent.com/52755177/228021780-379ba049-b450-4eb9-b957-16e4d6d68350.jpg)
+![backstockNotes4](https://user-images.githubusercontent.com/52755177/228021795-3fb7538c-cee0-4b2d-b508-5e2eecfbc0eb.jpg)
 
-## Brainstorming & Development Notes
 
-![backstockNotes1](https://user-images.githubusercontent.com/52755177/228020820-9b798a74-9b91-4cf2-b5ec-6bbcc3dc7135.jpg)
-![backstockNotes2](https://user-images.githubusercontent.com/52755177/228020832-e1d46345-3108-4532-a58a-2bdd418953ac.jpg)
-![backstockNotes3](https://user-images.githubusercontent.com/52755177/228020848-d6a3accd-858b-4dbd-8f2f-e1f114233c7c.jpg)
-![backstockNotes4](https://user-images.githubusercontent.com/52755177/228020856-2138d75b-8be9-4afb-bb09-06d4c50b87c2.jpg)
+## Documentation
+
+These are Katie's original notes for brainstorming, organization, and development.
+
+<img width="250px" src="https://user-images.githubusercontent.com/52755177/228021753-cdced0e6-cfc7-4f30-bfd3-ed96c35a79f3.jpg" alt="Handwritten notes about Backstock Application" />
+<img width="250px" src="https://user-images.githubusercontent.com/52755177/228021765-89b023f9-3446-4927-b091-c5654158aacb.jpg" alt="Handwritten notes about Backstock Application" />
+<img width="250px" src="https://user-images.githubusercontent.com/52755177/228021780-379ba049-b450-4eb9-b957-16e4d6d68350.jpg" alt="Handwritten notes about Backstock Application" />
+<img width="250px" src="https://user-images.githubusercontent.com/52755177/228021795-3fb7538c-cee0-4b2d-b508-5e2eecfbc0eb.jpg" alt="Handwritten notes about Backstock Application" />
 
 ---
 
